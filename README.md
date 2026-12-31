@@ -2,6 +2,8 @@
 
 ![LeonUber](images/home.jpg)
 
+## ⬇️ [Download LeonUber 1.0](https://github.com/Jonathan29200/LeonUber/raw/main/download/LeonUber-1.0.zip)
+
 Your phone. Your car. Your customers. Welcome to Leonida's night shift. 🌴🌃  
 
 Become a driver in GTA VI with a real app, drawn directly on your in-game phone! 📱  
@@ -34,7 +36,7 @@ Go online, accept rides, look after your rating and climb the levels.
 
 ## 📦 INSTALL
 
-1️⃣ Download **LeonUber-1.0.zip** from [Releases](../../releases/latest) and extract it  
+1️⃣ [**Download LeonUber-1.0.zip**](https://github.com/Jonathan29200/LeonUber/raw/main/download/LeonUber-1.0.zip) and extract it  
 2️⃣ Run Installer.bat and follow the steps  
 🔧 Manual: copy the "scripts" folder into your Tequila folder  
 🗑️ Uninstall: run Desinstaller.bat  
